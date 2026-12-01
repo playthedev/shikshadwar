@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+// import Link from "next/link";
 import { Container } from "@/components/shared/container";
 import { MaskReveal } from "@/components/shared/mask-reveal";
 import { Reveal } from "@/components/shared/reveal";
@@ -87,6 +87,7 @@ export function AboutIntro() {
               <Reveal delay={0.15}>
                 <p className="text-base leading-relaxed text-muted-foreground">{fifth}</p>
               </Reveal>
+              {/* Story page hidden for now.
               <Reveal delay={0.2}>
                 <Link
                   href="/our-story/"
@@ -95,6 +96,7 @@ export function AboutIntro() {
                   Read the story behind Shikshadwar →
                 </Link>
               </Reveal>
+              */}
             </div>
           </div>
         </div>

@@ -4,8 +4,9 @@ import { ImpactBar } from "@/components/home/impact-bar";
 import { AboutIntro } from "@/components/about/about-intro";
 import { MissionVision } from "@/components/about/mission-vision";
 import { Certificates } from "@/components/about/certificates";
-import { Trustees } from "@/components/about/trustees";
-import { Team } from "@/components/about/team";
+// Trustees and members sections hidden for now.
+// import { Trustees } from "@/components/about/trustees";
+// import { Team } from "@/components/about/team";
 import { FinalCta } from "@/components/home/final-cta";
 
 export const metadata: Metadata = {
@@ -27,8 +28,8 @@ export default function AboutUsPage() {
       <AboutIntro />
       <MissionVision />
       <Certificates />
-      <Trustees />
-      <Team />
+      {/* <Trustees /> */}
+      {/* <Team /> */}
       <FinalCta />
     </>
   );

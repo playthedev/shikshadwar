@@ -9,8 +9,8 @@ export interface HeroSlide {
   href: string;
 }
 
-// Same five banners, headlines and click-through destinations as the
-// client's reference site — one per programme, in the same order.
+// Banners, headlines and click-through destinations from the client's
+// reference site, in the same order (sustainable development banner removed).
 export const heroSlides: HeroSlide[] = [
   {
     image: "/images/hero/education-banner.jpg",
@@ -50,15 +50,5 @@ export const heroSlides: HeroSlide[] = [
     subheading: "Empower. Skill. Employ. Transform. — building youth as leaders of social change.",
     ctaLabel: "Donate Now",
     href: "/youth-empowerment/",
-  },
-  {
-    image: "/images/hero/sustainable-development-banner.png",
-    alt: "Two volunteers plant a sapling together as part of a Shikshadwar tree-plantation drive",
-    objectPosition: "center 30%",
-    headline: "Green Earth Begins With One Tree",
-    subheading:
-      "Awareness and eco-friendly household and agricultural practices in a rural context.",
-    ctaLabel: "Donate Now",
-    href: "/sustainable-development/",
   },
 ];

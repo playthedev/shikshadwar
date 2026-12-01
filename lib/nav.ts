@@ -36,7 +36,7 @@ export const primaryNav: NavItem[] = [
     href: "/about-us/",
     children: [
       { label: "About Us", href: "/about-us/" },
-      { label: "Story Behind Shikshadwar", href: "/our-story/" },
+      // { label: "Story Behind Shikshadwar", href: "/our-story/" },
       { label: "Annual Reports", href: "/annual-reports/" },
       { label: "Statutory Documents", href: "/statutory-documents/" },
     ],
@@ -70,7 +70,7 @@ export const footerProgrammeLinks: NavLink[] = workLinks;
 
 export const footerAboutLinks: NavLink[] = [
   { label: "About Us", href: "/about-us/" },
-  { label: "Story Behind Shikshadwar", href: "/our-story/" },
+  // { label: "Story Behind Shikshadwar", href: "/our-story/" },
   { label: "Annual Reports", href: "/annual-reports/" },
   { label: "Statutory Documents", href: "/statutory-documents/" },
   { label: "Sponsor a Child", href: "/sponsor-a-child/" },

@@ -29,15 +29,6 @@ export const certificates = [
     image: "/images/about/cert-vocational-skill-training.png",
   },
   {
-    title: "Recognition in GBSSS School",
-    description:
-      "Formal recognition from the Government Boys Senior Secondary School for our on-ground education and mentoring work.",
-    // Tall event photo rather than a document scan — bias the crop toward
-    // the top so faces aren't cut off when it's cropped to a landscape card.
-    image: "/images/about/cert-recognition-gbsss.png",
-    objectPosition: "center 20%",
-  },
-  {
     title: "Teaching Vocational Skills — Bhalswa Village",
     description:
       "Ministry of Education (Vidyanjali) certificate for teaching vocational skills at Govt. Boys Sr. Sec. School, Bhalswa Village, Delhi.",
@@ -67,7 +58,7 @@ export const trustees = [
   {
     slug: "manish-mandal",
     name: "Manish Mandal",
-    role: "Founder and CEO",
+    role: "Founder",
     image: "/images/about/trustee-manish-mandal.png",
     bio: [
       "Manish Mandal is the Founder Trustee of Shikshadwar Foundation, a mission-driven organisation dedicated to advancing inclusive and sustainable development through education, women empowerment, youth development, sustainable livelihoods, and environmental conservation. As a visionary social leader, he is committed to building institutions that empower marginalised communities and create long-term social impact through innovation, collaboration, and community participation.",
@@ -81,7 +72,7 @@ export const trustees = [
   {
     slug: "suraj-kumar-mandal",
     name: "Suraj Kumar Mandal",
-    role: "Co-Founder & Director Programs",
+    role: "Trustee",
     image: "/images/about/trustee-suraj-kumar-mandal.jpg",
     bio: [
       "Suraj is a dedicated social development professional and Trustee of Shikshadwar Foundation, with over five years of experience in designing and implementing community-based development programmes. His expertise spans education, youth development, public health, women's empowerment, environmental sustainability, community engagement, and corporate social responsibility (CSR).",
