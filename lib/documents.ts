@@ -23,9 +23,10 @@ export const statutoryDocuments: DocumentEntry[] = [
     file: "/documents/80g-certificate.pdf",
     fileSizeLabel: "54 KB",
   },
-  {
-    title: "NGO Darpan Registration Certificate",
-    file: "/documents/darpan-registration-certificate.pdf",
-    fileSizeLabel: "30.5 MB",
-  },
+  // Hidden for now.
+  // {
+  //   title: "NGO Darpan Registration Certificate",
+  //   file: "/documents/darpan-registration-certificate.pdf",
+  //   fileSizeLabel: "30.5 MB",
+  // },
 ];
